@@ -2701,6 +2701,50 @@
         }
       ],
       "evidence_sha256": "d4aee8d372df2a890b6283e7d1885e3f68b57190c7d3f4b9466a61beffc16016"
+    },
+    {
+      "slug": "oliviarossi-minimax-h3-singularity-x-10eros-max-prism",
+      "entity": "OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/oliviarossi-minimax-h3-singularity-x-10eros-max-prism/",
+      "repository": "https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM",
+      "summary": "OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM is a Hugging Face model repository published by OliviaRossi and tagged for —. The saved 2026-11-27 catalog classified it under Other with the other license.",
+      "selection_context": "Use this dated reference to find the publisher model card for — work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-11-27T19:12:04.561574+00:00",
+      "reviewed_on": "2026-11-28",
+      "last_successful_source_commit": "8185d71a4cbb12e892fd80f01d2235cc4f8a0454",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM",
+          "title": "Publisher model card",
+          "evidence_sha256": "108084a460e21e024f6a395f0cbc47cbb43efda14f90d84160589e1d24216566"
+        }
+      ],
+      "evidence_sha256": "108084a460e21e024f6a395f0cbc47cbb43efda14f90d84160589e1d24216566"
+    },
+    {
+      "slug": "pika-labs-pika-h3-flex",
+      "entity": "Pika-Labs/Pika-H3-Flex",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/pika-labs-pika-h3-flex/",
+      "repository": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+      "summary": "Pika-Labs/Pika-H3-Flex is a Hugging Face model repository published by Pika-Labs and tagged for image to video. The saved 2026-11-27 catalog classified it under Video with the other license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image to video work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-11-27T19:12:04.561574+00:00",
+      "reviewed_on": "2026-11-28",
+      "last_successful_source_commit": "8185d71a4cbb12e892fd80f01d2235cc4f8a0454",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+          "title": "Publisher model card",
+          "evidence_sha256": "11ad974d7caaa4bcbfc85a5a73ba936e82bf0120354883eae3f4f5b4f80e1d9b"
+        }
+      ],
+      "evidence_sha256": "11ad974d7caaa4bcbfc85a5a73ba936e82bf0120354883eae3f4f5b4f80e1d9b"
     }
   ],
   "retirements": [],
