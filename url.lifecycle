@@ -2745,6 +2745,50 @@
         }
       ],
       "evidence_sha256": "11ad974d7caaa4bcbfc85a5a73ba936e82bf0120354883eae3f4f5b4f80e1d9b"
+    },
+    {
+      "slug": "krea-krea-2-turbo",
+      "entity": "krea/Krea-2-Turbo",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/krea-krea-2-turbo/",
+      "repository": "https://huggingface.co/krea/Krea-2-Turbo",
+      "summary": "krea/Krea-2-Turbo is a Hugging Face model repository published by krea and tagged for text to image. The saved 2026-11-28 catalog classified it under Image with the other license.",
+      "selection_context": "Use this dated reference to find the publisher model card for text to image work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The publisher gates the model files behind an access agreement.",
+      "last_catalog_snapshot": "2026-11-28T17:49:53.573762+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "e7819d2c5466e6ee1a981c45741576bc754b2e2d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/krea/Krea-2-Turbo",
+          "title": "Publisher model page metadata (gated card)",
+          "evidence_sha256": "c48bcb04c8e43beec80287ac49f8ace4f0d645173ff2050a31af9ca9f25085fb"
+        }
+      ],
+      "evidence_sha256": "c48bcb04c8e43beec80287ac49f8ace4f0d645173ff2050a31af9ca9f25085fb"
+    },
+    {
+      "slug": "nvidia-nvidia-nemotron-3-5-bolt-e4b-4gb",
+      "entity": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/nvidia-nvidia-nemotron-3-5-bolt-e4b-4gb/",
+      "repository": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "summary": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB is a Hugging Face model repository published by nvidia and tagged for text generation. The saved 2026-11-28 catalog classified it under Text with the other license.",
+      "selection_context": "Use this dated reference to find the publisher model card for text generation work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:49:53.573762+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "e7819d2c5466e6ee1a981c45741576bc754b2e2d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+          "title": "Publisher model card",
+          "evidence_sha256": "8a06cc67a204a173512f631b7eb8325c220236c543ee5007ecbecddeec272b20"
+        }
+      ],
+      "evidence_sha256": "8a06cc67a204a173512f631b7eb8325c220236c543ee5007ecbecddeec272b20"
     }
   ],
   "retirements": [],
