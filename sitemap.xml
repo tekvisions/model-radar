@@ -1,156 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://modelradar.kymatalabs.com/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-mini/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-5-27b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/unsloth-inkling-2-mini-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sulphurai-sulphur-3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/lightricks-ltx-2-5/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-inkling-2-mini-uncensored-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/inworld-voice-isolator/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-inkling-2-mini-gsq-rco-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/llamaindex-ocria-nano-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-nemotron-labs-image-30b-a3b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-imagesr-2-0/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/apple-depthpro2/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/baidu-ernie-5-5-flash-preview/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/strata-engine-inkling-2-mini-strata/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-708b-a41b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-inkling-2-mini-abliterated-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-8-27b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-ling-3-2-air/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sand-ai-magi-2-preview/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nari-labs-qwen3-8-27b-nariq-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/higurashi-ai-haru-4b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-ming-image-0-2-design/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein-comfy/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/davidau-qwen3-8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/chatrlabs-qwen-image-2-1-uncensored-omni-quantized/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/facebook-sam3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/krafton-raon-1-mini/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1017/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/aleph-alpha-kolibri-1-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/harness-hub-qwen3-8-27b-pi-adapted/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-loop-9b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/huihui-ai-huihui-qwen3-8-27b-abliterated-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-lingsante-3-1-flash/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-ternary-bonsai-2-5-27b-uncensored-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sentinel7-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/lakonik-pi-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/pyannote-speaker-diarization-community-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/memtensor-memt-1-0-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/mlx-community-indextts-2-fp16/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/llamaindex-ocria-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-lingsante-3-1-air-vl/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/unsloth-qwen3-8-flash-next-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-30b-a3b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-37b-a4b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-small/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tencent-omnievie-4b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/meta-llama-meta-llama-3-8b-instruct/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ccore-inkling-2-mini-3d-coder/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/minimaxai-minimax-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/dealignai-deepseek-v4-1-flash-1017-uncensored-fp8/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy4-flash/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-37b-a4b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tenstrip-10eros-max/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/facebook-dinov3-vitl16-pretrain-lvd1689m/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/davidau-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/unsloth-qwen3-8-27b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-8-flash-next/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nokeepai-inkling-2-mini-unbound/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/alissonerdx-te-pk-minimax-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/davidau-inkling-2-mini-26b-heretic-uncensored-turbo-brilliance-50x-v2-agi-neo-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nokeepai-inkling-2-mini-unbound-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/lightx2v-minimax-h3-turbo-fusion/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-deepseek-v4-1-flash-1017-uncensored-gsq-rco-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/pyannote-speaker-diarization-3-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/black-forest-labs-flux-2-klein-base-9b-fp8/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-30b-a3b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/facebook-sam3-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-nemotron-3-5-parse/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/knowledgator-edgecoder-multilingual-61m/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-u1-6-8b-mot/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-qwen3-8-flash-next-uncensored-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/alissonerdx-qwen3-5-9b-minimax-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/minimaxai-minimax-h3-image/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-loop-9b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/thinkingmachines-tml-d24-varloop-research/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/internlm-sage-interaction/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/kyutai-pocket-tts/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/moonshotai-kimi-k3-1-pro/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/carypalmer-kintsugi-27b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-qwen3-8-27b-gsq-rco-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/memtensor-memt-1-0-flash/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/surogate-surogate3-7-35b-a3b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/openuncensored-inkling-2-mini-uncensored/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sentence-transformers-all-minilm-l6-v2/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/google-gemma-4-26b-a4b-it/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/briaai-rmbg-3-0/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/pocis-qwen-image-2-1-pixelhead/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/thedrummer-glm-steam-320b-a18b-v2-fp8/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/supermansundies-minimax-h3-image-pose-transfer-lora/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/harness-hub-inkling-2-mini-pi-adapted-preview/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/obliteratus-inkling-2-mini-obliterated/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/studioyebisu-ship-it-drama-3-japanese-speech-cpp-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ostris-ostris-h3-image-vae/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/akatz-ai-minimax-h3-character-swap-lora/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/fishaudio-drama-3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/openmoss-team-moss-image-sft/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sakasegawa-haru-4b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-7b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-6-0-vsr-2-0-distilled2steps-diffusers/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/pedromarinhodev-kandinsky-sr-comfyui/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-qwen3-8-27b-uncensored-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/meituan-longcat-longcat-video-avatar-1-6/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/lovartai-h3-vae-mt/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigaam-v4/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/meta-llama-llama-3-2-3b-instruct/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/k2-fsa-omnivoice/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-nvidia-nemotron-parse-2-0/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/jesdga-qwen3-8-flash-next-basalt/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/bharatgenai-patram1-5-7b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-qwen3-8-27b-nvfp4-qad/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/mradermacher-deepseek-v4-pro-qwen3-5-9b-uncensored-heretic-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/mehdi-hf-tiny-ava/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigaam-multilingual-v2/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/migtissera-tess-4-5-26b-a3b-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/strata-engine-hy4-flash-strata/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/eltokh7-inkling-2-mini-decision/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-minimax-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/microsoft-aion-1-0-instruct-2-3b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/circlestone-labs-anima/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/stabilityai-stable-audio-3-small-sfx/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/aratako-drama-3-japanese/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-1-7b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/radixark-daisyrose-27b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sc117-inkling-2-mini-abliterated-strata/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/akahsizrr-voltron-1-1-mini/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sergiogmn-inkling-2-mini-cyber-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/retro-diffusion-rd-flow-64/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/google-gemma-3-1b-it/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-6-35b-a3b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-qwen3-8-flash-next-gsq-rco-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/webai-official-twil-8b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-moss-image/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/baidu-unlimited-ocr-2/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/knowledgator-edgecoder-31m/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/pika-labs-pika-h3-flex/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/lovartai-mtvedit-h3/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/tensorforger-steppe-wan2-1/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/baidu-ernie-5-5-flash-preview-fp8/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/migtissera-tess-4-5-26b-a3b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/mia-ailab-glm-5-3-flash-derisked-cyber-exl3-4bpw/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/facebook-vggt-omega/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-inkling-2-mini-gguf/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/warmbloodaban-minimax-h3-singularity/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/alissonerdx-minimax-h3-comfyui/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/apple-fastframes-l/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-roborsi-27b/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-mini/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-5-27b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sulphurai-sulphur-3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/unsloth-inkling-2-mini-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-imagesr-2-0/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/lightricks-ltx-2-5/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-inkling-2-mini-gsq-rco-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-inkling-2-mini-uncensored-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-nemotron-labs-image-30b-a3b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/llamaindex-ocria-nano-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/baidu-ernie-5-5-flash-preview/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/inworld-voice-isolator/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sand-ai-magi-2-preview/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-ming-image-0-2-design/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-8-27b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-inkling-2-mini-abliterated-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/strata-engine-inkling-2-mini-strata/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/higurashi-ai-haru-4b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein-comfy/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/apple-depthpro2/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/xingchen-agi-xing4-1-preview-nvfp4/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/krafton-raon-1-mini/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nari-labs-qwen3-8-27b-nariq-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/facebook-sam3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1017/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-ling-3-2-air/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ibm-granite-granite-docling-v2-2b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sliderforthewin-looped-qwen3-8-27b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/davidau-qwen3-8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/mistralai-mistral-multimodal-embed-1b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/chatrlabs-qwen-image-2-1-uncensored-omni-quantized/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-ternary-bonsai-2-5-27b-uncensored-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-708b-a41b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-loop-9b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/huihui-ai-huihui-qwen3-8-27b-abliterated-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ibm-granite-granite-docling-v2-500m/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/llamaindex-ocria-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-30b-a3b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/rightnowai-duplex-v0/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/aleph-alpha-kolibri-1-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-37b-a4b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/harness-hub-qwen3-8-27b-pi-adapted/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-37b-a4b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/pyannote-speaker-diarization-community-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/minimaxai-minimax-h3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-30b-a3b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/obliteratus-inkling-2-mini-obliterated/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/lakonik-pi-h3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sentinel7-h3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/dealignai-deepseek-v4-1-flash-1017-uncensored-fp8/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigaam-v4/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/meta-llama-meta-llama-3-8b-instruct/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nokeepai-inkling-2-mini-unbound/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/mradermacher-deepseek-v4-pro-qwen3-5-9b-uncensored-heretic-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/lightx2v-minimax-h3-turbo-fusion/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/alissonerdx-te-pk-minimax-h3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-u1-6-8b-mot/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/facebook-dinov3-vitl16-pretrain-lvd1689m/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-8-flash-next/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ccore-inkling-2-mini-3d-coder/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/davidau-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/unsloth-qwen3-8-27b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nokeepai-inkling-2-mini-unbound-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/poseljacob-inkling-2-mini-tweet-v5/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-lingsante-3-1-flash/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tenstrip-10eros-max/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy4-flash/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-omnievie-4b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/xingchen-agi-xing4-1-preview-mindspore/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/supermansundies-minimax-h3-image-pose-transfer-lora/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/mia-ailab-glm-5-3-flash-derisked-cyber-exl3-4bpw/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/k2-fsa-omnivoice/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/aratako-drama-3-japanese/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/moonshotai-kimi-k3-1-pro/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/memtensor-memt-1-0-pro/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-imagesr-2-0-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-loop-9b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/studioyebisu-ship-it-drama-3-japanese-speech-cpp-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ostris-ostris-h3-image-vae/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sc117-qwen3-8-flash-next-gsq-rco-abliterated-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/pyannote-speaker-diarization-3-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/bharatgenai-patram1-5-7b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/atomicchat-deepseek-v4-1-flash-1017-uncensored-gsq-rco-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-small/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-7b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/lovartai-h3-vae-mt/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/xingchen-agi-xing4-1-preview/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/aminitech-soma-1x-lite/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/sergiogmn-inkling-2-mini-cyber-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ashmotv-h3-style-transfer-lora/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/harness-hub-inkling-2-mini-pi-adapted/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/kyutai-pocket-tts/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen-image-2-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-ming-image/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-qwen3-8-27b-nvfp4-qad/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/knowledgator-edgecoder-31m/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/minimaxai-minimax-h3-image/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/retro-diffusion-rd-flow-64/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/circlestone-labs-anima/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/google-gemma-4-e4b-it/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/jesdga-qwen3-8-flash-next-basalt/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/openmoss-team-moss-image-sft/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nynxz-platokeys/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/migtissera-tess-4-5-26b-a3b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-qwen3-8-27b-uncensored-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-qwen3-8-flash-next-uncensored-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/meta-llama-llama-3-2-3b-instruct/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/wan-ai-wan2-2-ti2v-5b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-6-35b-a3b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-1-7b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/zyphra-zonos3-mini/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/adventists-ai-sophon-realtime-4b-flash/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/lovartai-mtvedit-h3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/akahsizrr-voltron-1-1-mini/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/baidu-ernie-5-5-flash-preview-fp8/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/mlx-community-indextts-2-fp16/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/thinkingmachines-tml-d24-varloop-research/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen3-5-9b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/google-gemma-4-31b-it/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/stabilityai-stable-audio-3-small-sfx/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-1-7b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/occ-ai-occ-4b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ai-sage-gigachat3-5-omni-432b-a28b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-5-27b-mlx-2bit/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/angelslim-ds-v4-1-flash-dfly2-b6/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/minimalabs-klm-1-6-chat/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/abiray-inkling-2-mini-unbound-uncensored-v3-1-gsq-rco-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-minimax-h3/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-1-8b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/microsoft-aion-1-0-instruct-2-3b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/alissonerdx-minimax-h3-comfyui/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-qwen3-8-flash-next-gsq-rco-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/viggle-viggle-remake/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/pika-labs-pika-h3-flex/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/tencent-hy-mt3-1-8b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ekam-libra-tts/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/baidu-ernie-5-5-flash-preview-bf16/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/inclusionai-lingsante-3-1-air-vl/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-inkling-2-mini-abliterated/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/meta-llama-llama-3-1-8b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/openai-gpt-oss-20b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-qwen-image-2-1/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-9b-gguf/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-nvidia-nemotron-3-5-bolt-e4b-4gb/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ibm-granite-granite-vision-5-0-4b/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-moss-image/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://modelradar.kymatalabs.com/m/akhaliq-pika-h3-flex-turbo-lora/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/kaitchup-qwen3-8-27b-slq-gguf/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/chatrlabs-qwen-image-2-1-uncensored-omni-lora-v0-1/</loc><lastmod>2026-11-03</lastmod></url>
@@ -209,15 +209,15 @@
   <url><loc>https://modelradar.kymatalabs.com/m/burner22-numbat/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/ccore-qwen3-5-4b-3d-coder/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/ccore-qwen3-5-4b-glb-3d-coder/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/comfy-org-qwen-image-2-1/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/convaiinnovations-laya/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/diffuspace-clover-35b-a3b-preview/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/divagr1925-qwen3-5-4b-qwenputer/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/edge0-audio8-tts-realistic-air/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/efficient-large-model-open-h3-regenerate-2k/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/facebook-sam3-1/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/fishaudio-drama-3/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/fusioncow-sulphur-3/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/google-embeddinggemma-2/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/google-gemma-4-31b-it/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/hauhaucs-qwen3-8-27b-uncensored-hauhaucs-aggressive-mtp-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/huihui-ai-huihui-deepseek-v4-1-flash-1017-abliterated-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-deepseek-v4-1-flash-1017-gsq-rco-coder-gguf/</loc><lastmod>2026-11-25</lastmod></url>
@@ -229,7 +229,6 @@
   <url><loc>https://modelradar.kymatalabs.com/m/lightx2v-minimax-h3-prompt-rewriter-qwen3-8-27b-ref2va/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/liquidai-d1-2b/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-1-7b-base/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-1-7b-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-omni-2b-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/liquidai-lfm3-omni-2b/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/lodestones-chroma-h3/</loc><lastmod>2026-11-25</lastmod></url>
@@ -243,7 +242,6 @@
   <url><loc>https://modelradar.kymatalabs.com/m/orcarouter-deepseek-v4-1-flash-1017-abliterated-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-27b-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/recursivesi-flint/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/sc117-qwen3-8-flash-next-gsq-rco-abliterated-gguf/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-6-8-code2video/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/sensenova-sensenova-loop-9b-preview/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/servicenow-ai-apriel-voice-27b-preview/</loc><lastmod>2026-11-25</lastmod></url>
@@ -256,13 +254,13 @@
   <url><loc>https://modelradar.kymatalabs.com/m/zai-org-glm-5-3-flash/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/pyannote-segmentation-3-0/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/akatz-ai-minimax-h3-character-swap-lora/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/nanbeige-nanbeige4-3-33b/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/black-forest-labs-flux-1-dev/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/hexgrad-kokoro-82m/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/meta-llama-llama-3-1-8b-instruct/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/qwen-qwen-image-2-1/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/oliviarossi-minimax-h3-singularity-x-10eros-max-prism/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://modelradar.kymatalabs.com/m/krea-krea-2-turbo/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://modelradar.kymatalabs.com/m/nvidia-nvidia-nemotron-3-5-bolt-e4b-4gb/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/baidu-unlimited-ocr-2/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://modelradar.kymatalabs.com/m/ista-daslab-qwen3-8-27b-gsq-rco-gguf/</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>
