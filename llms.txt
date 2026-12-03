@@ -2,7 +2,7 @@
 
 > Model Radar: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-02T07:18:37.103314+00:00
+Snapshot collected: 2026-12-03T12:04:40.531750+00:00
 Current catalog records: 150
 
 ## Sources and interpretation
@@ -22,46 +22,46 @@ The default order follows Hugging Face trendingScore. Downloads, likes and last-
 
 ## Current catalog sample
 
-- [thinkingmachines/Inkling-2-Mini](https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-mini/) — Vision
-- [baidu/Unlimited-SVG](https://modelradar.kymatalabs.com/m/baidu-unlimited-svg/) — Vision
 - [Amazon-FMR/Ergo](https://modelradar.kymatalabs.com/m/amazon-fmr-ergo/) — Text
+- [baidu/Unlimited-SVG](https://modelradar.kymatalabs.com/m/baidu-unlimited-svg/) — Vision
+- [thinkingmachines/Inkling-2-Mini](https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-mini/) — Vision
 - [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-5-27b-gguf/) — Text
 - [kandinskylab/Kandinsky-ImageSR-2.0](https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-imagesr-2-0/) — Image
-- [SulphurAI/Sulphur-3](https://modelradar.kymatalabs.com/m/sulphurai-sulphur-3/) — Other
-- [ibm-granite/granite-docling-v2-2b](https://modelradar.kymatalabs.com/m/ibm-granite-granite-docling-v2-2b/) — Vision
-- [mistralai/Mistral-Multimodal-Embed-1B](https://modelradar.kymatalabs.com/m/mistralai-mistral-multimodal-embed-1b/) — Embeddings
-- [unsloth/Inkling-2-Mini-GGUF](https://modelradar.kymatalabs.com/m/unsloth-inkling-2-mini-gguf/) — Vision
 - [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://modelradar.kymatalabs.com/m/ista-daslab-inkling-2-mini-gsq-rco-gguf/) — Text
-- [poseljacob/Inkling-2-Mini-tweet-v5](https://modelradar.kymatalabs.com/m/poseljacob-inkling-2-mini-tweet-v5/) — Other
 - [Lightricks/LTX-2.5](https://modelradar.kymatalabs.com/m/lightricks-ltx-2-5/) — Video
-- [nvidia/Nemotron-Labs-Image-30B-A3B](https://modelradar.kymatalabs.com/m/nvidia-nemotron-labs-image-30b-a3b/) — Image
+- [SulphurAI/Sulphur-3](https://modelradar.kymatalabs.com/m/sulphurai-sulphur-3/) — Other
+- [unsloth/Inkling-2-Mini-GGUF](https://modelradar.kymatalabs.com/m/unsloth-inkling-2-mini-gguf/) — Vision
+- [ibm-granite/granite-docling-v2-2b](https://modelradar.kymatalabs.com/m/ibm-granite-granite-docling-v2-2b/) — Vision
 - [google/cellgemma-e4b](https://modelradar.kymatalabs.com/m/google-cellgemma-e4b/) — Text
-- [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-inkling-2-mini-uncensored-gguf/) — Vision
 - [inclusionAI/Ming-Image-0.2-Design](https://modelradar.kymatalabs.com/m/inclusionai-ming-image-0-2-design/) — Image
-- [sliderforthewin/Looped-Qwen3.8-27B](https://modelradar.kymatalabs.com/m/sliderforthewin-looped-qwen3-8-27b/) — Other
-- [sand-ai/MAGI-2-preview](https://modelradar.kymatalabs.com/m/sand-ai-magi-2-preview/) — Other
+- [mistralai/Mistral-Multimodal-Embed-1B](https://modelradar.kymatalabs.com/m/mistralai-mistral-multimodal-embed-1b/) — Embeddings
 - [Qwen/Qwen3.8-27B](https://modelradar.kymatalabs.com/m/qwen-qwen3-8-27b/) — Vision
-- [higurashi-ai/Haru-4B](https://modelradar.kymatalabs.com/m/higurashi-ai-haru-4b/) — Audio
-- [llamaindex/OCRia-nano-1](https://modelradar.kymatalabs.com/m/llamaindex-ocria-nano-1/) — Vision
+- [poseljacob/Inkling-2-Mini-tweet-v5](https://modelradar.kymatalabs.com/m/poseljacob-inkling-2-mini-tweet-v5/) — Other
+- [nvidia/Nemotron-Labs-Image-30B-A3B](https://modelradar.kymatalabs.com/m/nvidia-nemotron-labs-image-30b-a3b/) — Image
 - [facebook/sam-3d-body-dinov3](https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/) — Other
-- [oracomputing/Inkling-2-Mini-Ora-GGUF](https://modelradar.kymatalabs.com/m/oracomputing-inkling-2-mini-ora-gguf/) — Vision
-- [strata-engine/Inkling-2-Mini-Strata](https://modelradar.kymatalabs.com/m/strata-engine-inkling-2-mini-strata/) — Vision
-- [orcarouter/Inkling-2-Mini-abliterated-GGUF](https://modelradar.kymatalabs.com/m/orcarouter-inkling-2-mini-abliterated-gguf/) — Text
-- [black-forest-labs/flux-3-image-klein-comfy](https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein-comfy/) — Image
-- [inworld/voice-isolator](https://modelradar.kymatalabs.com/m/inworld-voice-isolator/) — Audio
-- [Ekam/Libra-TTS](https://modelradar.kymatalabs.com/m/ekam-libra-tts/) — Audio
-- [facebook/sam3](https://modelradar.kymatalabs.com/m/facebook-sam3/) — Vision
-- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1017/) — Vision
-- [DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF](https://modelradar.kymatalabs.com/m/davidau-qwen3-8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf/) — Vision
-- [apple/DepthPro2](https://modelradar.kymatalabs.com/m/apple-depthpro2/) — Vision
-- [ai-sage/GigaChat4-708B-A41B](https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-708b-a41b/) — Text
-- [harness-hub/Inkling-2-Mini-pi-adapted](https://modelradar.kymatalabs.com/m/harness-hub-inkling-2-mini-pi-adapted/) — Vision
-- [AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-ternary-bonsai-2-5-27b-uncensored-gguf/) — Text
-- [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://modelradar.kymatalabs.com/m/chatrlabs-qwen-image-2-1-uncensored-omni-quantized/) — Image
+- [LumineResearch/Lumine2](https://modelradar.kymatalabs.com/m/lumineresearch-lumine2/) — Vision
+- [sand-ai/MAGI-2-preview](https://modelradar.kymatalabs.com/m/sand-ai-magi-2-preview/) — Other
 - [alesha-pro/Looped-Qwen3.8-Flash-Next](https://modelradar.kymatalabs.com/m/alesha-pro-looped-qwen3-8-flash-next/) — Other
-- [ai-sage/GigaChat4-37B-A4B-GGUF](https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-37b-a4b-gguf/) — Text
+- [llamaindex/OCRia-nano-1](https://modelradar.kymatalabs.com/m/llamaindex-ocria-nano-1/) — Vision
+- [facebook/sam3](https://modelradar.kymatalabs.com/m/facebook-sam3/) — Vision
+- [black-forest-labs/flux-3-image-klein-comfy](https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein-comfy/) — Image
+- [sliderforthewin/Looped-Qwen3.8-27B](https://modelradar.kymatalabs.com/m/sliderforthewin-looped-qwen3-8-27b/) — Other
+- [strata-engine/Inkling-2-Mini-Strata](https://modelradar.kymatalabs.com/m/strata-engine-inkling-2-mini-strata/) — Vision
+- [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-inkling-2-mini-uncensored-gguf/) — Vision
+- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1017/) — Vision
 - [caveman-so/caveling-2-mini](https://modelradar.kymatalabs.com/m/caveman-so-caveling-2-mini/) — Vision
-- [ai-sage/GigaChat4-37B-A4B](https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-37b-a4b/) — Text
+- [Ashmotv/H3-Style-Transfer-LoRA](https://modelradar.kymatalabs.com/m/ashmotv-h3-style-transfer-lora/) — Video
+- [harness-hub/Inkling-2-Mini-pi-adapted](https://modelradar.kymatalabs.com/m/harness-hub-inkling-2-mini-pi-adapted/) — Vision
+- [pyannote/speaker-diarization-community-1](https://modelradar.kymatalabs.com/m/pyannote-speaker-diarization-community-1/) — Audio
+- [ai-sage/GigaChat4-708B-A41B](https://modelradar.kymatalabs.com/m/ai-sage-gigachat4-708b-a41b/) — Text
+- [ccore/Inkling-2-Mini-3D-Coder](https://modelradar.kymatalabs.com/m/ccore-inkling-2-mini-3d-coder/) — Text
+- [oracomputing/Inkling-2-Mini-Ora-GGUF](https://modelradar.kymatalabs.com/m/oracomputing-inkling-2-mini-ora-gguf/) — Vision
+- [PramaLLC/BEN3](https://modelradar.kymatalabs.com/m/pramallc-ben3/) — Vision
+- [apple/DepthPro2](https://modelradar.kymatalabs.com/m/apple-depthpro2/) — Vision
+- [inworld/voice-isolator](https://modelradar.kymatalabs.com/m/inworld-voice-isolator/) — Audio
+- [OpenUncensored/Ergo-Uncensored](https://modelradar.kymatalabs.com/m/openuncensored-ergo-uncensored/) — Text
+- [higurashi-ai/Haru-4B](https://modelradar.kymatalabs.com/m/higurashi-ai-haru-4b/) — Audio
+- [meta-llama/Meta-Llama-3-8B-Instruct](https://modelradar.kymatalabs.com/m/meta-llama-meta-llama-3-8b-instruct/) — Text
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope

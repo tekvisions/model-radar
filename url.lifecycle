@@ -2833,6 +2833,72 @@
         }
       ],
       "evidence_sha256": "867bb809e727fd60cc124e2612a0793adaec8d9c3d81b0a29471d265ad6e8c29"
+    },
+    {
+      "slug": "kyutai-pocket-tts",
+      "entity": "kyutai/pocket-tts",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/kyutai-pocket-tts/",
+      "repository": "https://huggingface.co/kyutai/pocket-tts",
+      "summary": "kyutai/pocket-tts is a Hugging Face model repository published by kyutai and tagged for —. The saved 2026-12-02 catalog classified it under Other with the cc-by-4.0 license.",
+      "selection_context": "Use this dated reference to find the publisher model card for — work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The publisher gates the model files behind an access agreement.",
+      "last_catalog_snapshot": "2026-12-02T07:18:37.103314+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "f878e5c45a45b4f84e6be5c5af20f6d4432c46b9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/kyutai/pocket-tts",
+          "title": "Publisher model page metadata (gated card)",
+          "evidence_sha256": "21666a8d6727642fc8681640f2d3ebd9ad582b01fb91db02e48f5f684ea6057a"
+        }
+      ],
+      "evidence_sha256": "21666a8d6727642fc8681640f2d3ebd9ad582b01fb91db02e48f5f684ea6057a"
+    },
+    {
+      "slug": "liquidai-lfm3-1-7b",
+      "entity": "LiquidAI/LFM3-1.7B",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/liquidai-lfm3-1-7b/",
+      "repository": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+      "summary": "LiquidAI/LFM3-1.7B is a Hugging Face model repository published by LiquidAI and tagged for text generation. The saved 2026-12-02 catalog classified it under Text with the other license.",
+      "selection_context": "Use this dated reference to find the publisher model card for text generation work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-12-02T07:18:37.103314+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "f878e5c45a45b4f84e6be5c5af20f6d4432c46b9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+          "title": "Publisher model card",
+          "evidence_sha256": "a8b81d3167d5bcdd7370e1c865e88c480b54175e4f039bfefda43cb10293c81f"
+        }
+      ],
+      "evidence_sha256": "a8b81d3167d5bcdd7370e1c865e88c480b54175e4f039bfefda43cb10293c81f"
+    },
+    {
+      "slug": "pyannote-speaker-diarization-3-1",
+      "entity": "pyannote/speaker-diarization-3.1",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/pyannote-speaker-diarization-3-1/",
+      "repository": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+      "summary": "pyannote/speaker-diarization-3.1 is a Hugging Face model repository published by pyannote and tagged for automatic speech recognition. The saved 2026-12-02 catalog classified it under Audio with the mit license.",
+      "selection_context": "Use this dated reference to find the publisher model card for automatic speech recognition work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The publisher gates the model files behind an access agreement.",
+      "last_catalog_snapshot": "2026-12-02T07:18:37.103314+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "f878e5c45a45b4f84e6be5c5af20f6d4432c46b9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+          "title": "Publisher model page metadata (gated card)",
+          "evidence_sha256": "7c3c2ce56b893609d8f107733342863fe96425d40e0f03cc85001ee8f6905fe5"
+        }
+      ],
+      "evidence_sha256": "7c3c2ce56b893609d8f107733342863fe96425d40e0f03cc85001ee8f6905fe5"
     }
   ],
   "retirements": [],
