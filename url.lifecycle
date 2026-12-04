@@ -2899,6 +2899,28 @@
         }
       ],
       "evidence_sha256": "7c3c2ce56b893609d8f107733342863fe96425d40e0f03cc85001ee8f6905fe5"
+    },
+    {
+      "slug": "davidau-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf",
+      "entity": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/davidau-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf/",
+      "repository": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+      "summary": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF is a Hugging Face model repository published by DavidAU and tagged for image text to text. The saved 2026-12-03 catalog classified it under Vision with the apache-2.0 license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image text to text work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The model name indicates that safety tuning was removed or altered; review the publisher terms and the risks of that change before any use.",
+      "last_catalog_snapshot": "2026-12-03T12:04:40.531750+00:00",
+      "reviewed_on": "2026-12-04",
+      "last_successful_source_commit": "f34880fc1c0214f552d4616f0ef47f4a0ef7e1f4",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-04 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+          "title": "Publisher model card",
+          "evidence_sha256": "3723324d750a2cde9dceba9a33ded420222746ab21e833316dad0951e6bf9cab"
+        }
+      ],
+      "evidence_sha256": "3723324d750a2cde9dceba9a33ded420222746ab21e833316dad0951e6bf9cab"
     }
   ],
   "retirements": [],
