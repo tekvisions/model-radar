@@ -2921,6 +2921,28 @@
         }
       ],
       "evidence_sha256": "3723324d750a2cde9dceba9a33ded420222746ab21e833316dad0951e6bf9cab"
+    },
+    {
+      "slug": "dealignai-deepseek-v4-1-flash-1017-uncensored-fp8",
+      "entity": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/dealignai-deepseek-v4-1-flash-1017-uncensored-fp8/",
+      "repository": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+      "summary": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8 is a Hugging Face model repository published by dealignai and tagged for image text to text. The saved 2026-12-05 catalog classified it under Vision with the mit license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image text to text work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The model name indicates that safety tuning was removed or altered; review the publisher terms and the risks of that change before any use.",
+      "last_catalog_snapshot": "2026-12-05T18:27:49.878278+00:00",
+      "reviewed_on": "2026-12-06",
+      "last_successful_source_commit": "fb177cb3541d3998d807f1f5137fa27082a639bf",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-06 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8",
+          "title": "Publisher model card",
+          "evidence_sha256": "fcbeeeb6ee973a9c86af89116c5dd151806e29b8d7017d433120cb1b05749134"
+        }
+      ],
+      "evidence_sha256": "fcbeeeb6ee973a9c86af89116c5dd151806e29b8d7017d433120cb1b05749134"
     }
   ],
   "retirements": [],
