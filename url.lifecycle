@@ -2943,6 +2943,28 @@
         }
       ],
       "evidence_sha256": "fcbeeeb6ee973a9c86af89116c5dd151806e29b8d7017d433120cb1b05749134"
+    },
+    {
+      "slug": "unsloth-qwen3-8-27b-gguf",
+      "entity": "unsloth/Qwen3.8-27B-GGUF",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/unsloth-qwen3-8-27b-gguf/",
+      "repository": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
+      "summary": "unsloth/Qwen3.8-27B-GGUF is a Hugging Face model repository published by unsloth and tagged for —. The saved 2026-12-07 catalog classified it under Other with the apache-2.0 license.",
+      "selection_context": "Use this dated reference to find the publisher model card for — work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-12-07T23:23:35.155934+00:00",
+      "reviewed_on": "2026-12-08",
+      "last_successful_source_commit": "15247b0686d9f0512bf6f9b357bd4d202db9f16d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-08 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
+          "title": "Publisher model card",
+          "evidence_sha256": "68884946cd5043f191733b0acf7714dc6a1aeb055ee911ec4c487515178b69a2"
+        }
+      ],
+      "evidence_sha256": "68884946cd5043f191733b0acf7714dc6a1aeb055ee911ec4c487515178b69a2"
     }
   ],
   "retirements": [],
