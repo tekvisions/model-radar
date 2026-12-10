@@ -2965,6 +2965,50 @@
         }
       ],
       "evidence_sha256": "68884946cd5043f191733b0acf7714dc6a1aeb055ee911ec4c487515178b69a2"
+    },
+    {
+      "slug": "huihui-ai-huihui-qwen3-8-27b-abliterated-gguf",
+      "entity": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/huihui-ai-huihui-qwen3-8-27b-abliterated-gguf/",
+      "repository": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "summary": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF is a Hugging Face model repository published by huihui-ai and tagged for image text to text. The saved 2026-12-08 catalog classified it under Vision with the apache-2.0 license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image text to text work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The model name indicates that safety tuning was removed or altered; review the publisher terms and the risks of that change before any use.",
+      "last_catalog_snapshot": "2026-12-08T21:35:52.807058+00:00",
+      "reviewed_on": "2026-12-10",
+      "last_successful_source_commit": "20a0aee740a5170317b86c3f2dd1b594b25f1811",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-10 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+          "title": "Publisher model card",
+          "evidence_sha256": "3317ae825db91a9607528be43ed1c9ff2ab97ea47c750cd182fcf86a3ca0a1e7"
+        }
+      ],
+      "evidence_sha256": "3317ae825db91a9607528be43ed1c9ff2ab97ea47c750cd182fcf86a3ca0a1e7"
+    },
+    {
+      "slug": "orcarouter-qwen3-8-27b-uncensored-gguf",
+      "entity": "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/orcarouter-qwen3-8-27b-uncensored-gguf/",
+      "repository": "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+      "summary": "orcarouter/Qwen3.8-27B-Uncensored-GGUF is a Hugging Face model repository published by orcarouter and tagged for image text to text. The saved 2026-12-08 catalog classified it under Vision with the apache-2.0 license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image text to text work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements. The model name indicates that safety tuning was removed or altered; review the publisher terms and the risks of that change before any use. The publisher gates the model files behind an access agreement.",
+      "last_catalog_snapshot": "2026-12-08T21:35:52.807058+00:00",
+      "reviewed_on": "2026-12-10",
+      "last_successful_source_commit": "20a0aee740a5170317b86c3f2dd1b594b25f1811",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-10 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+          "title": "Publisher model page metadata (gated card)",
+          "evidence_sha256": "44624c60e47fea32ab91c1751fc03fafbb621bb51d28a7160c2713c3a686610f"
+        }
+      ],
+      "evidence_sha256": "44624c60e47fea32ab91c1751fc03fafbb621bb51d28a7160c2713c3a686610f"
     }
   ],
   "retirements": [],
