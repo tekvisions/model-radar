@@ -2,7 +2,7 @@
 
 > Model Radar: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-10T00:23:09.907266+00:00
+Snapshot collected: 2026-12-11T02:55:35.301610+00:00
 Current catalog records: 150
 
 ## Sources and interpretation
@@ -27,41 +27,41 @@ The default order follows Hugging Face trendingScore. Downloads, likes and last-
 - [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-qwen4-35b-a3b-uncensored-gguf/) — Vision
 - [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://modelradar.kymatalabs.com/m/ista-daslab-qwen4-35b-a3b-gsq-rco-gguf/) — Vision
 - [baidu/Unlimited-SVG](https://modelradar.kymatalabs.com/m/baidu-unlimited-svg/) — Vision
-- [Amazon-FMR/Ergo](https://modelradar.kymatalabs.com/m/amazon-fmr-ergo/) — Text
-- [openbmb/MiniCPM5-15B-A2.5B](https://modelradar.kymatalabs.com/m/openbmb-minicpm5-15b-a2-5b/) — Text
 - [CohereLabs/cohere-transcribe-2.0](https://modelradar.kymatalabs.com/m/coherelabs-cohere-transcribe-2-0/) — Audio
+- [ideogram-ai/Ideogram-4.6-dev](https://modelradar.kymatalabs.com/m/ideogram-ai-ideogram-4-6-dev/) — Image
+- [Amazon-FMR/Ergo](https://modelradar.kymatalabs.com/m/amazon-fmr-ergo/) — Text
 - [Qwen/Qwen4-35B-A3B-FP8](https://modelradar.kymatalabs.com/m/qwen-qwen4-35b-a3b-fp8/) — Vision
-- [google/medgemma-2-26B-A4B-it](https://modelradar.kymatalabs.com/m/google-medgemma-2-26b-a4b-it/) — Vision
-- [thinkingmachines/Inkling-2-Mini](https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-mini/) — Vision
+- [Nanbeige/Nanbeige4.3-3B](https://modelradar.kymatalabs.com/m/nanbeige-nanbeige4-3-3b/) — Text
 - [strata-engine/Qwen4-35B-A3B-Strata](https://modelradar.kymatalabs.com/m/strata-engine-qwen4-35b-a3b-strata/) — Text
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://modelradar.kymatalabs.com/m/orcarouter-qwen4-35b-a3b-abliterated-gguf/) — Text
+- [openbmb/MiniCPM5-15B-A2.5B](https://modelradar.kymatalabs.com/m/openbmb-minicpm5-15b-a2-5b/) — Text
 - [Lightricks/LTX-2.5](https://modelradar.kymatalabs.com/m/lightricks-ltx-2-5/) — Video
-- [google/medgemma-2-E4B-it](https://modelradar.kymatalabs.com/m/google-medgemma-2-e4b-it/) — Multimodal
-- [Nanbeige/Nanbeige4.3-3B](https://modelradar.kymatalabs.com/m/nanbeige-nanbeige4-3-3b/) — Text
-- [LumineResearch/Lumine2](https://modelradar.kymatalabs.com/m/lumineresearch-lumine2/) — Vision
-- [black-forest-labs/flung-8b](https://modelradar.kymatalabs.com/m/black-forest-labs-flung-8b/) — Text
 - [GensPI/Vidu-S3](https://modelradar.kymatalabs.com/m/genspi-vidu-s3/) — Video
-- [sliderforthewin/Looped-Qwen4-35B-A3B](https://modelradar.kymatalabs.com/m/sliderforthewin-looped-qwen4-35b-a3b/) — Other
-- [PaddlePaddle/PaddleOCR-VL-1.8](https://modelradar.kymatalabs.com/m/paddlepaddle-paddleocr-vl-1-8/) — Vision
-- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://modelradar.kymatalabs.com/m/sc117-qwen4-35b-a3b-abliterated-ud-gguf/) — Vision
-- [ibm-granite/granite-docling-v2-2b](https://modelradar.kymatalabs.com/m/ibm-granite-granite-docling-v2-2b/) — Vision
+- [black-forest-labs/flung-8b](https://modelradar.kymatalabs.com/m/black-forest-labs-flung-8b/) — Text
+- [google/medgemma-2-26B-A4B-it](https://modelradar.kymatalabs.com/m/google-medgemma-2-26b-a4b-it/) — Vision
+- [thinkingmachines/Inkling-2-Mini](https://modelradar.kymatalabs.com/m/thinkingmachines-inkling-2-mini/) — Vision
 - [jesdga/Qwen4-35B-A3B-Basalt](https://modelradar.kymatalabs.com/m/jesdga-qwen4-35b-a3b-basalt/) — Other
+- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://modelradar.kymatalabs.com/m/sc117-qwen4-35b-a3b-abliterated-ud-gguf/) — Vision
+- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://modelradar.kymatalabs.com/m/ideogram-ai-ideogram-4-6-dev-comfy/) — Image
+- [sliderforthewin/Looped-Qwen4-35B-A3B](https://modelradar.kymatalabs.com/m/sliderforthewin-looped-qwen4-35b-a3b/) — Other
 - [OpenUncensored/Qwen4-35B-A3B-Uncensored](https://modelradar.kymatalabs.com/m/openuncensored-qwen4-35b-a3b-uncensored/) — Vision
-- [google/cellgemma-e4b](https://modelradar.kymatalabs.com/m/google-cellgemma-e4b/) — Text
+- [google/medgemma-2-E4B-it](https://modelradar.kymatalabs.com/m/google-medgemma-2-e4b-it/) — Multimodal
 - [OBLITERATUS/Qwen4-35B-A3B-OBLITERATED](https://modelradar.kymatalabs.com/m/obliteratus-qwen4-35b-a3b-obliterated/) — Vision
-- [ideogram-ai/Ideogram-4.6-dev](https://modelradar.kymatalabs.com/m/ideogram-ai-ideogram-4-6-dev/) — Image
-- [kandinskylab/Kandinsky-ImageSR-2.0](https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-imagesr-2-0/) — Image
 - [CohereLabs/cohere-transcribe-2.0-nano](https://modelradar.kymatalabs.com/m/coherelabs-cohere-transcribe-2-0-nano/) — Audio
+- [LumineResearch/Lumine2](https://modelradar.kymatalabs.com/m/lumineresearch-lumine2/) — Vision
+- [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://modelradar.kymatalabs.com/m/sergiogmn-qwen4-35b-a3b-cyber-gguf/) — Vision
+- [google/magenta-realtime-3](https://modelradar.kymatalabs.com/m/google-magenta-realtime-3/) — Audio
 - [Cactus-Compute/mirage](https://modelradar.kymatalabs.com/m/cactus-compute-mirage/) — Vision
-- [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://modelradar.kymatalabs.com/m/prism-ml-ternary-bonsai-2-5-27b-gguf/) — Text
-- [facebook/sam-3d-body-dinov3](https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/) — Other
 - [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://modelradar.kymatalabs.com/m/lpfchan-qwen4-35b-a3b-multilingual-fix-lora/) — Vision
+- [ibm-granite/granite-docling-v2-2b](https://modelradar.kymatalabs.com/m/ibm-granite-granite-docling-v2-2b/) — Vision
+- [google/cellgemma-e4b](https://modelradar.kymatalabs.com/m/google-cellgemma-e4b/) — Text
 - [facebook/sam3](https://modelradar.kymatalabs.com/m/facebook-sam3/) — Vision
+- [weightspacelabs/theta-3B](https://modelradar.kymatalabs.com/m/weightspacelabs-theta-3b/) — Other
+- [kandinskylab/Kandinsky-ImageSR-2.0](https://modelradar.kymatalabs.com/m/kandinskylab-kandinsky-imagesr-2-0/) — Image
 - [black-forest-labs/flux-3-image-klein-comfy](https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein-comfy/) — Image
+- [facebook/universal-brain-base](https://modelradar.kymatalabs.com/m/facebook-universal-brain-base/) — Other
 - [SC117/Qwen4-35B-A3B-abliterated-Strata](https://modelradar.kymatalabs.com/m/sc117-qwen4-35b-a3b-abliterated-strata/) — Vision
-- [higurashi-ai/Haru-122B-A10B-Preview](https://modelradar.kymatalabs.com/m/higurashi-ai-haru-122b-a10b-preview/) — Audio
-- [Blackfrost-AI/Cyber-Frost-35B](https://modelradar.kymatalabs.com/m/blackfrost-ai-cyber-frost-35b/) — Vision
-- [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF](https://modelradar.kymatalabs.com/m/dealignai-qwen4-35b-a3b-uncensored-gguf/) — Vision
+- [facebook/sam-3d-body-dinov3](https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/) — Other
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
