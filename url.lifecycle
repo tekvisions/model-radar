@@ -3031,6 +3031,28 @@
         }
       ],
       "evidence_sha256": "2acbea690374c1285fa5a15389e07d0661ec90877117e270e00c778187c775d1"
+    },
+    {
+      "slug": "deepseek-ai-deepseek-v4-1-flash-1017",
+      "entity": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1017/",
+      "repository": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "summary": "deepseek-ai/DeepSeek-V4.1-Flash-1017 is a Hugging Face model repository published by deepseek-ai and tagged for image text to text. The saved 2026-12-20 catalog classified it under Vision with the mit license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image text to text work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-12-20T15:27:43.588830+00:00",
+      "reviewed_on": "2026-12-21",
+      "last_successful_source_commit": "98a25acc0e68bfefb47af470fd85551b6cef11d4",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-21 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "title": "Publisher model card",
+          "evidence_sha256": "b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a"
+        }
+      ],
+      "evidence_sha256": "b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a"
     }
   ],
   "retirements": [],
