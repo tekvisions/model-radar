@@ -3053,6 +3053,28 @@
         }
       ],
       "evidence_sha256": "b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a"
+    },
+    {
+      "slug": "qwen-qwen3-8-flash-next",
+      "entity": "Qwen/Qwen3.8-Flash-Next",
+      "canonical_url": "https://modelradar.kymatalabs.com/m/qwen-qwen3-8-flash-next/",
+      "repository": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+      "summary": "Qwen/Qwen3.8-Flash-Next is a Hugging Face model repository published by Qwen and tagged for image text to text. The saved 2026-12-23 catalog classified it under Vision with the other license.",
+      "selection_context": "Use this dated reference to find the publisher model card for image text to text work, then compare it with the current ranked models before choosing a checkpoint.",
+      "limitations": "Automated dated publisher model-card check, not an independent quality, safety, licensing or hardware test. No current rank or trending score is assigned. Verify the current model card, license, intended use and hardware requirements.",
+      "last_catalog_snapshot": "2026-12-23T16:54:23.535851+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "d135a8fdd5ca222be4753d33f900145325833afc",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+          "title": "Publisher model card",
+          "evidence_sha256": "5c151489c5de6ba51318e5e03d9ffb80622f118b37e7af550a6c174c5a9fe104"
+        }
+      ],
+      "evidence_sha256": "5c151489c5de6ba51318e5e03d9ffb80622f118b37e7af550a6c174c5a9fe104"
     }
   ],
   "retirements": [],
