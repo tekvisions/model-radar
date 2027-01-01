@@ -2,7 +2,7 @@
 
 > Model Radar: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-31T17:32:52.145867+00:00
+Snapshot collected: 2027-01-01T17:46:46.828025+00:00
 Current catalog records: 150
 
 ## Sources and interpretation
@@ -24,44 +24,44 @@ The default order follows Hugging Face trendingScore. Downloads, likes and last-
 
 - [TelegramMessenger/TinyASR](https://modelradar.kymatalabs.com/m/telegrammessenger-tinyasr/) — Audio
 - [openbmb/MiniCPM-o-5_5](https://modelradar.kymatalabs.com/m/openbmb-minicpm-o-5-5/) — Multimodal
-- [FermionResearch/Neutrino-2](https://modelradar.kymatalabs.com/m/fermionresearch-neutrino-2/) — Text
 - [Qwen/Qwen4-35B-A3B](https://modelradar.kymatalabs.com/m/qwen-qwen4-35b-a3b/) — Vision
 - [sand-ai/MAGI-2](https://modelradar.kymatalabs.com/m/sand-ai-magi-2/) — Video
-- [meta-models/Muse-Glimmer-1.5-30B](https://modelradar.kymatalabs.com/m/meta-models-muse-glimmer-1-5-30b/) — Vision
 - [neuphonic/neutts-mini-1](https://modelradar.kymatalabs.com/m/neuphonic-neutts-mini-1/) — Audio
-- [inclusionAI/Ling-3.3-flash](https://modelradar.kymatalabs.com/m/inclusionai-ling-3-3-flash/) — Vision
-- [zai-org/GLM-5.4](https://modelradar.kymatalabs.com/m/zai-org-glm-5-4/) — Vision
-- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://modelradar.kymatalabs.com/m/mistralai-nemochonk-nano-95b-a7b-preview/) — Vision
+- [FermionResearch/Neutrino-2](https://modelradar.kymatalabs.com/m/fermionresearch-neutrino-2/) — Text
+- [meta-models/Muse-Glimmer-1.5-30B](https://modelradar.kymatalabs.com/m/meta-models-muse-glimmer-1-5-30b/) — Vision
 - [unsloth/Qwen4-35B-A3B-GGUF](https://modelradar.kymatalabs.com/m/unsloth-qwen4-35b-a3b-gguf/) — Vision
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1214/) — Vision
 - [Lightricks/LTX-2.5](https://modelradar.kymatalabs.com/m/lightricks-ltx-2-5/) — Video
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://modelradar.kymatalabs.com/m/mistralai-nemochonk-nano-95b-a7b-preview/) — Vision
+- [zai-org/GLM-5.4](https://modelradar.kymatalabs.com/m/zai-org-glm-5-4/) — Vision
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://modelradar.kymatalabs.com/m/deepseek-ai-deepseek-v4-1-flash-1214/) — Vision
+- [inclusionAI/Ling-3.3-flash](https://modelradar.kymatalabs.com/m/inclusionai-ling-3-3-flash/) — Vision
+- [riverai-org/River-1-Base](https://modelradar.kymatalabs.com/m/riverai-org-river-1-base/) — Text
 - [facebook/stem-fission](https://modelradar.kymatalabs.com/m/facebook-stem-fission/) — Audio
-- [ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF](https://modelradar.kymatalabs.com/m/ista-daslab-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf/) — Vision
+- [Agnes-AI/Agnes-3.1-Flash](https://modelradar.kymatalabs.com/m/agnes-ai-agnes-3-1-flash/) — Vision
 - [nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF](https://modelradar.kymatalabs.com/m/nvidia-nvidia-nemotron-labs-dory2-0-4b-gguf/) — Text
-- [tencent/Hy4.1-flash](https://modelradar.kymatalabs.com/m/tencent-hy4-1-flash/) — Vision
 - [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-qwen4-35b-a3b-uncensored-gguf/) — Vision
+- [oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF](https://modelradar.kymatalabs.com/m/oracomputing-muse-glimmer-1-5-30b-ora-gguf/) — Vision
 - [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://modelradar.kymatalabs.com/m/nvidia-nemotron-labs-cascade-3-30b-a3b/) — Text
 - [black-forest-labs/flux-3-image-klein-comfy](https://modelradar.kymatalabs.com/m/black-forest-labs-flux-3-image-klein-comfy/) — Image
+- [vllm-sr/mobius-1-flash](https://modelradar.kymatalabs.com/m/vllm-sr-mobius-1-flash/) — Other
+- [ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF](https://modelradar.kymatalabs.com/m/ista-daslab-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf/) — Vision
+- [Agnes-AI/Agnes-3.1-Pro](https://modelradar.kymatalabs.com/m/agnes-ai-agnes-3-1-pro/) — Vision
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-muse-glimmer-1-5-30b-uncensored-gguf/) — Vision
-- [oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF](https://modelradar.kymatalabs.com/m/oracomputing-muse-glimmer-1-5-30b-ora-gguf/) — Vision
+- [facebook/sam-3d-body-dinov3](https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/) — Other
+- [tencent/Hy4.1-flash](https://modelradar.kymatalabs.com/m/tencent-hy4-1-flash/) — Vision
+- [inclusionAI/Agent-Venus-35BA3B](https://modelradar.kymatalabs.com/m/inclusionai-agent-venus-35ba3b/) — Vision
+- [meta-llama/Meta-Llama-3-8B-Instruct](https://modelradar.kymatalabs.com/m/meta-llama-meta-llama-3-8b-instruct/) — Text
 - [LoyalAI/loyal-6gb](https://modelradar.kymatalabs.com/m/loyalai-loyal-6gb/) — Text
 - [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://modelradar.kymatalabs.com/m/ista-daslab-muse-glimmer-1-5-30b-gsq-rco-gguf/) — Vision
-- [inclusionAI/Agent-Venus-35BA3B](https://modelradar.kymatalabs.com/m/inclusionai-agent-venus-35ba3b/) — Vision
-- [vllm-sr/mobius-1-flash](https://modelradar.kymatalabs.com/m/vllm-sr-mobius-1-flash/) — Other
-- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://modelradar.kymatalabs.com/m/unsloth-muse-glimmer-1-5-30b-gguf/) — Vision
-- [facebook/sam-3d-body-dinov3](https://modelradar.kymatalabs.com/m/facebook-sam-3d-body-dinov3/) — Other
-- [meta-llama/Meta-Llama-3-8B-Instruct](https://modelradar.kymatalabs.com/m/meta-llama-meta-llama-3-8b-instruct/) — Text
-- [facebook/sam3](https://modelradar.kymatalabs.com/m/facebook-sam3/) — Vision
-- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://modelradar.kymatalabs.com/m/sc117-qwen4-35b-a3b-abliterated-ud-gguf/) — Vision
-- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://modelradar.kymatalabs.com/m/ideogram-ai-ideogram-4-6-dev-comfy/) — Image
 - [Alissonerdx/MAGI-2-ComfyUI](https://modelradar.kymatalabs.com/m/alissonerdx-magi-2-comfyui/) — Video
+- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://modelradar.kymatalabs.com/m/ideogram-ai-ideogram-4-6-dev-comfy/) — Image
+- [pewdsiepie/Ajax-9B-GGUF](https://modelradar.kymatalabs.com/m/pewdsiepie-ajax-9b-gguf/) — Other
+- [facebook/sam3](https://modelradar.kymatalabs.com/m/facebook-sam3/) — Vision
 - [openbmb/MiniCPM-o-5_5-gguf](https://modelradar.kymatalabs.com/m/openbmb-minicpm-o-5-5-gguf/) — Multimodal
-- [facebook/dinov3-vitl16-pretrain-lvd1689m](https://modelradar.kymatalabs.com/m/facebook-dinov3-vitl16-pretrain-lvd1689m/) — Other
 - [inclusionAI/LLaDA3.0-Live](https://modelradar.kymatalabs.com/m/inclusionai-llada3-0-live/) — Audio
-- [subash/H3-Vanish-Anything](https://modelradar.kymatalabs.com/m/subash-h3-vanish-anything/) — Other
-- [apple/FLiTo](https://modelradar.kymatalabs.com/m/apple-flito/) — 3D
-- [AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF](https://modelradar.kymatalabs.com/m/atomicchat-deepseek-v4-1-flash-1214-uncensored-gsq-rco-gguf/) — Text
-- [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://modelradar.kymatalabs.com/m/chatrlabs-qwen-image-2-1-uncensored-omni-quantized/) — Image
+- [ByteDance/DreamLite2](https://modelradar.kymatalabs.com/m/bytedance-dreamlite2/) — Image
+- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://modelradar.kymatalabs.com/m/sc117-qwen4-35b-a3b-abliterated-ud-gguf/) — Vision
+- [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://modelradar.kymatalabs.com/m/unsloth-muse-glimmer-1-5-30b-gguf/) — Vision
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
